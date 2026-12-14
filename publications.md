@@ -20,14 +20,16 @@ A list of Jeff's publications is also available through
 <br>
 
 ## Preprints
-* Dann, E.\*<sup>&#8224;</sup>, __Spence, J. P.__\*<sup>&#8224;</sup>, Ota, M., Engreitz, J. M., Marson, A., Pritchard, J. K.<sup>&#8224;</sup>  [Trait Causal Models: from GWAS, perturbations, and omics to predictive models of human biology.](https://doi.org/10.5281/zenodo.23426257) _Zenodo preprint_.
+* Milind, N.\*<sup>,&#8224;</sup>, Zhu, H.\*<sup>,&#8224;</sup>, Pritchard, J. K.<sup>&#8224;</sup>, and __Spence, J. P.__<sup>&#8224;</sup>  [Approximating full sample likelihoods from case-control rare variant summary statistics.](https://doi.org/10.64898/2026.12.08.26369872) _medRxiv preprint_.
+
+* Dann, E.\*<sup>,&#8224;</sup>, __Spence, J. P.__\*<sup>,&#8224;</sup>, Ota, M., Engreitz, J. M., Marson, A., Pritchard, J. K.<sup>&#8224;</sup>  [Trait Causal Models: from GWAS, perturbations, and omics to predictive models of human biology.](https://doi.org/10.5281/zenodo.23426257) _Zenodo preprint_.
 [\[.pdf\]](/assets/tcms.pdf)
 
 * Deng, Y.<sup>&#8224;</sup>, Pritchard, J. K.<sup>&#8224;</sup>, and __Spence, J. P.__<sup>&#8224;</sup> [Coalescent-Based Time-Stratified Statistics Reveal Population Structure Dynamics using the Ancestral Recombination Graph.](https://doi.org/10.64898/2026.08.11.744210) _bioRxiv preprint_.
 
 
 ## 2026
-* Gerlach, P. A.\*<sup>&#8224;</sup>, Milind, N.\*<sup>&#8224;</sup>, __Spence, J. P.__<sup>&#8224;</sup>, and Pritchard, J. K.<sup>&#8224;</sup> [High false sign rates in transcriptome-wide association studies.](https://doi.org/10.1038/s41588-026-02796-4) _Nature Genetics_ (2026).
+* Gerlach, P. A.\*<sup>,&#8224;</sup>, Milind, N.\*<sup>,&#8224;</sup>, __Spence, J. P.__<sup>&#8224;</sup>, and Pritchard, J. K.<sup>&#8224;</sup> [High false sign rates in transcriptome-wide association studies.](https://doi.org/10.1038/s41588-026-02796-4) _Nature Genetics_ (2026).
 
 
 * __Spence, J. P.__ and Patel, R. A. [Insights into human evolution from large genetic biobanks.](https://doi.org/10.1016/j.gde.2026.102545) _Current Opinion in Genetics & Development_ (2026).
@@ -53,7 +55,7 @@ A list of Jeff's publications is also available through
     [\[research briefing\]](https://www.nature.com/articles/d41586-025-04004-5)
 
 
-* __Spence, J. P.__\*<sup>&#8224;</sup>, Mostafavi, H.\*<sup>&#8224;</sup>, Ota, M.<sup>&#8224;</sup>, Milind, N., Gjorgjieva, T., Smith, C. J., Simons, Y. B., Sella, G., and Pritchard, J. K.<sup>&#8224;</sup> [Specificity, length and luck drive gene rankings in association studies.](https://doi.org/10.1038/s41586-025-09703-7) _Nature_ (2026).
+* __Spence, J. P.__\*<sup>,&#8224;</sup>, Mostafavi, H.\*<sup>,&#8224;</sup>, Ota, M.<sup>&#8224;</sup>, Milind, N., Gjorgjieva, T., Smith, C. J., Simons, Y. B., Sella, G., and Pritchard, J. K.<sup>&#8224;</sup> [Specificity, length and luck drive gene rankings in association studies.](https://doi.org/10.1038/s41586-025-09703-7) _Nature_ (2026).
     [\[research briefing\]](https://www.nature.com/articles/d41586-025-03651-y)
     [\[research highlight\]](https://www.nature.com/articles/s41588-025-02459-w)
 
@@ -81,7 +83,7 @@ A list of Jeff's publications is also available through
 
 *  Rothschild, D.\*, Susanto, T. T.\*, Sui, X.\*, __Spence, J. P.__, Rangan, R., Genuth, N. R., Sinnott-Armstrong, N., Wang, X., Pritchard, J. K.<sup>&#8224;</sup>, and Barna, M.<sup>&#8224;</sup> [Diversity of ribosomes at the level of rRNA variation associated with human health and disease.](https://doi.org/10.1016/j.xgen.2024.100629) _Cell Genomics_ (2024).
 
-*  Zeng, T.\* <sup>,</sup> <sup>&#8224;</sup>, __Spence, J. P.__\* <sup>,</sup> <sup>&#8224;</sup>, Mostafavi, H., and Pritchard, J. K.<sup>&#8224;</sup> [Bayesian estimation of gene constraint from an evolutionary model with gene features.](https://doi.org/10.1038/s41588-024-01820-9) _Nature Genetics_ (2024).
+*  Zeng, T.\*<sup>,&#8224;</sup>, __Spence, J. P.__\*<sup>,&#8224;</sup>, Mostafavi, H., and Pritchard, J. K.<sup>&#8224;</sup> [Bayesian estimation of gene constraint from an evolutionary model with gene features.](https://doi.org/10.1038/s41588-024-01820-9) _Nature Genetics_ (2024).
 
 
 *  Antonio, M. L.\*, Weiß, C. L.\*, Gao, Z.\*, Sawyer, S.\*, Oberreiter, V, Moots, H. M., __Spence, J. P.__, _et al._ [Stable population structure in Europe since the Iron Age, despite high mobility.](https://doi.org/10.7554/eLife.79714.sa0) _eLife_ (2024).
